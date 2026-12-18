@@ -7,9 +7,9 @@ import { defineConfig, devices } from '@playwright/test';
  */
 const config = ({
   testDir: './tests',
-  timeout: 40*1000,
+  timeout: 12*1000,
   expect : {
-    timeout: 10*1000,
+    timeout: 12*1000,
   },
   reporter: 'html',
   use: {
